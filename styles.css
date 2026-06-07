@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: flex-end;
+    padding: 16px 24px;
+    gap: 16px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #202124;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    gap: 24px;
+}
+
+main img {
+    width: 272px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+}
+
+input[type="text"] {
+    width: 500px;
+    padding: 12px 20px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+    font-size: 16px;
+    outline: none;
+    box-shadow: 0 1px 6px rgba(32,33,36,0.1);
+}
+
+input[type="text"]:focus {
+    box-shadow: 0 1px 8px rgba(32,33,36,0.3);
+    border-color: transparent;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+}
+
+input[type="submit"] {
+    background-color: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+    border-color: #dadce0;
+}
+.advanced-main {
+    align-items: flex-start;
+    padding-left: 200px;
+}
+
+.advanced-main img {
+    margin-bottom: 8px;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: normal;
+    color: #202124;
+    margin-bottom: 16px;
+}
+
+.advanced-fields {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.advanced-fields p {
+    font-size: 16px;
+    color: #202124;
+    margin: 0;
+}
+
+.advanced-fields label {
+    font-size: 14px;
+    color: #3c4043;
+}
+
+.advanced-fields input[type="text"] {
+    width: 400px;
+}
+
+.btn-blue {
+    background-color: #1a73e8 !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.btn-blue:hover {
+    background-color: #1765cc !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.3) !important;
+}
